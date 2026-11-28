@@ -1,0 +1,684 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Selamat Ulang Tahun ke 26, My Love! 💗</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap');
+
+:root{
+  --pink:#6f9bb5;
+  --pink2:#dbe7ed;
+  --cream:#f4f2ec;
+  --dark:#172638;
+  --rose:#3f718f;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--cream);
+  color:var(--dark);
+  font-family:'DM Sans',sans-serif;
+  overflow-x:hidden;
+}
+h1,h2,h3,.serif{
+  font-family:'Playfair Display',serif;
+}
+button{cursor:pointer;font-family:inherit}
+section{padding:85px 20px}
+.container{max-width:950px;margin:auto}
+.center{text-align:center}
+.pink{color:var(--rose)}
+.small{font-size:13px;letter-spacing:2px;text-transform:uppercase}
+h2{font-size:clamp(30px,6vw,48px);margin:12px 0 20px}
+p{line-height:1.8}
+button.primary{
+  background:var(--rose);
+  color:white;border:0;padding:14px 28px;
+  border-radius:50px;font-size:15px;
+  box-shadow:0 8px 25px #3f718f44;
+  transition:.3s;
+}
+button.primary:hover{transform:scale(1.06)}
+button.outline{
+  border:1px solid var(--rose);
+  color:var(--rose);background:transparent;
+  padding:12px 24px;border-radius:40px;
+}
+#opening{
+  height:100svh;min-height:650px;
+  display:flex;align-items:center;justify-content:center;
+  text-align:center;padding:20px;
+  background:
+  radial-gradient(circle at 20% 20%,#d9e7ef 0,transparent 30%),
+  radial-gradient(circle at 80% 80%,#7fa8bf 0,transparent 35%),
+  linear-gradient(135deg,#edf3f5,#cbdce5,#a9c1ce);
+  position:relative;overflow:hidden;
+}
+#opening .content{position:relative;z-index:2;max-width:650px}
+#opening h1{font-size:clamp(45px,10vw,90px);line-height:1.1;margin:20px 0}
+#opening p{margin:20px 0}
+.floating{
+  position:absolute;animation:float 5s ease-in-out infinite;
+  opacity:.8;pointer-events:none;
+}
+@keyframes float{
+  0%,100%{transform:translateY(0) rotate(-5deg)}
+  50%{transform:translateY(-25px) rotate(8deg)}
+}
+.heart{font-size:30px}
+#main{display:none}
+.nav{
+  position:sticky;top:0;z-index:20;
+  background:#f4f2ecdd;backdrop-filter:blur(15px);
+  border-bottom:1px solid #d9e1e5;
+  display:flex;justify-content:center;gap:20px;
+  flex-wrap:wrap;padding:14px;
+}
+.nav a{
+  text-decoration:none;color:var(--dark);
+  font-size:12px;font-weight:bold;
+}
+.hero{
+  min-height:70vh;display:flex;align-items:center;
+  justify-content:center;text-align:center;
+  background:linear-gradient(140deg,#e8eff3,#f7f5ef);
+}
+.hero h1{font-size:clamp(45px,9vw,85px);line-height:1.2}
+.hero .big26{
+  font-size:clamp(100px,25vw,220px);
+  line-height:1;  color:#668ba3;
+  text-shadow:5px 8px 0 #f7f5ef;
+}
+.hero p{max-width:550px;margin:20px auto}
+.card{
+  background:white;border-radius:25px;padding:30px;
+  box-shadow:0 12px 35px #26374612;
+  border:1px solid #dde6ea;
+}
+#countdown{
+  display:flex;gap:12px;justify-content:center;
+  flex-wrap:wrap;margin:30px 0;
+}
+.timebox{
+  background:white;padding:20px 15px;
+  min-width:85px;border-radius:18px;
+  box-shadow:0 5px 20px #3f718f22;
+}
+.timebox strong{display:block;font-size:30px;color:var(--rose)}
+.timebox span{font-size:12px}
+.grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:18px;margin-top:30px;
+}
+.photo{
+  border-radius:22px;background:#dbe7ed;
+  aspect-ratio:3/4;overflow:hidden;position:relative;
+  box-shadow:0 8px 20px #00000010;
+}
+.photo img{
+  width:100%;height:100%;object-fit:cover;
+  transition:transform .5s;
+}
+.photo:hover img{transform:scale(1.08)}
+.photo .caption{
+  position:absolute;bottom:0;left:0;right:0;
+  padding:25px 12px 15px;color:white;
+  background:linear-gradient(transparent,#0008);
+  font-size:13px;
+}
+.placeholder{
+  display:flex;align-items:center;justify-content:center;
+  flex-direction:column;height:100%;text-align:center;
+  color:#4d6f83;padding:15px;font-size:14px;
+}
+.placeholder span{font-size:40px;margin-bottom:10px}
+.letter{
+  background:#fff;padding:40px 30px;
+  border-radius:6px;max-width:750px;margin:auto;
+  box-shadow:0 10px 35px #0000000d;
+  border:1px solid #dbe5ea;
+  line-height:2;
+}
+.letter p{margin-bottom:16px}
+.timeline{
+  max-width:650px;margin:40px auto;
+  border-left:2px solid var(--pink);
+  padding-left:30px;
+}
+.event{margin-bottom:30px;position:relative}
+.event:before{
+  content:'♥';position:absolute;left:-40px;
+  color:var(--rose);background:var(--cream);
+}
+.event h3{margin-bottom:8px}
+#gameArea{
+  height:350px;position:relative;overflow:hidden;
+  border-radius:25px;
+  background:linear-gradient(135deg,#dceaf1,#f1eee4);
+  border:1px dashed #7fa4b7;
+  margin-top:25px;
+}
+.gameHeart{
+  position:absolute;font-size:35px;
+  border:0;background:transparent;
+  animation:bounce 1s infinite alternate;
+}
+@keyframes bounce{to{transform:translateY(-15px)}}
+#score{font-size:25px;color:var(--rose);margin:15px}
+.jar{
+  font-size:100px;cursor:pointer;
+  animation:float 3s infinite;
+  display:inline-block;
+}
+.wish{
+  background:white;border:1px solid #d7e2e7;
+  padding:25px;border-radius:20px;margin:15px auto;
+  max-width:500px;display:none;
+  animation:fade .5s;
+}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+#final{
+  background:linear-gradient(135deg,#b9ccd7,#ede8dc);
+}
+footer{padding:35px;text-align:center;font-size:12px}
+.musicButton{
+  position:fixed;bottom:20px;right:20px;z-index:40;
+  display:grid;place-items:center;
+  width:54px;height:54px;padding:0;border:0;border-radius:50%;
+  background:var(--dark);color:white;
+  box-shadow:0 8px 24px #17263835;
+  transition:transform .2s,background .2s;
+}
+.musicButton:hover{transform:translateY(-2px);background:var(--rose)}
+.musicButton.is-playing{background:var(--rose)}
+.musicButtonIcon svg{
+  display:block;width:25px;height:25px;
+  fill:currentColor;
+}
+#toast{
+  position:fixed;bottom:85px;left:50%;
+  transform:translateX(-50%);
+  background:#172638;color:white;
+  padding:12px 22px;border-radius:50px;
+  z-index:50;display:none;font-size:13px;
+}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:100}
+@media(max-width:650px){
+  .grid{grid-template-columns:repeat(2,1fr);gap:12px}
+  section{padding:65px 18px}
+  .card{padding:22px}
+  .letter{padding:25px 20px}
+  .nav{gap:12px}
+  .nav a{font-size:10px}
+}
+</style>
+</head>
+<body>
+
+<canvas id="confetti"></canvas>
+
+<!-- OPENING -->
+<div id="opening">
+  <div class="floating heart" style="top:10%;left:10%">💗</div>
+  <div class="floating heart" style="top:15%;right:12%;animation-delay:1s">🌷</div>
+  <div class="floating heart" style="bottom:15%;left:15%;animation-delay:2s">💕</div>
+  <div class="floating heart" style="bottom:10%;right:15%;animation-delay:1.5s">✨</div>
+
+  <div class="content">
+    <div class="small">Hadiah kecil untuk pacar aku yang ganteng</div>
+    <h1>Hallo Sayangku<br><span class="pink">Dimyati Ardiansyah S</span></h1>
+    <p>Ada sesuatu buat yang hari ini bertambah usia... 🥹</p>
+    <button class="primary" onclick="openGift()">Buka yang bukaaa 💌</button>
+    <p class="small" style="margin-top:35px">Spesial inimah buat si Sayang.</p>
+  </div>
+</div>
+
+<!-- MAIN -->
+<div id="main">
+
+<nav class="nav">
+  <a href="#home">RUMAH</a>
+  <a href="#timer">HITUNG MUNDUR</a>
+  <a href="#memories">KENANGAN</a>
+  <a href="#letter">SURAT</a>
+  <a href="#timeline">CERITA KITA</a>
+  <a href="#game">GAME</a>
+  <a href="#wishes">KEINGINAN</a>
+  <a href="#final">AKHIR</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+<div class="container">
+  <div class="small pink">8 Desember 2026 · Hari Spesialmu Sayang</div>
+  <div class="big26">26</div>
+  <h1>Barakallah Fii Umrik,<br><span class="pink">Kesayangankuu!</span></h1>
+  <p>Untuk laki-laki baik yang membuat hidupku lebih indah, dan membuat duniaku lebih berwarna.</p>
+  <div style="margin-top:30px">🎂 🧸 💗</div>
+</div>
+</section>
+
+<!-- COUNTDOWN -->
+<section id="timer">
+<div class="container center">
+  <div class="small pink">Hari spesial</div>
+  <h2>Kita mulai hari mu <i> yang baru</i></h2>
+  <p>Hari ulang tahunmu yang ke-26.</p>
+  <div id="countdown">
+    <div class="timebox"><strong id="days">00</strong><span>Days</span></div>
+    <div class="timebox"><strong id="hours">00</strong><span>Hours</span></div>
+    <div class="timebox"><strong id="minutes">00</strong><span>Minutes</span></div>
+    <div class="timebox"><strong id="seconds">00</strong><span>Seconds</span></div>
+  </div>
+  <p class="pink">8 Desember 2026 ♡</p>
+</div>
+</section>
+
+<!-- PHOTOS -->
+<section id="memories" style="background:#edf2f4">
+<div class="container center">
+  <div class="small pink">Sedikit Kenangan Kita</div>
+  <h2>Our <i>Memories</i> 📸</h2>
+  <p>Setiap foto punya cerita. Setiap cerita punya tempat di hati aku.</p>
+
+  <div class="grid">
+
+    <!-- GANTI URL FOTO DI BAGIAN SRC -->
+    <div class="photo">
+      <img src="images/pav.jpg"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="placeholder" style="display:none"><span>📷</span>Foto kenangan 1</div>
+      <div class="caption">Momen Favorit ♡</div>
+    </div>
+
+    <div class="photo">
+      <img src="images/ursmile.jpg"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="placeholder" style="display:none"><span>📷</span>Foto kenangan 2</div>
+      <div class="caption">Senyumanmu yang manis</div>
+    </div>
+
+    <div class="photo">
+      <img src="images/never%20forget.jpg"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="placeholder" style="display:none"><span>📷</span>Foto kenangan 3</div>
+      <div class="caption">Hari yang tidak akan kulupakan</div>
+    </div>
+
+    <div class="photo">
+      <img src="images/pav%20personn.jpg"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="placeholder" style="display:none"><span>📷</span>Foto kenangan 4</div>
+      <div class="caption">Orang Favoritku</div>
+    </div>
+
+    <div class="photo">
+      <img src="images/forever.jpg"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="placeholder" style="display:none"><span>📷</span>Foto kenangan 5</div>
+      <div class="caption">Momen yang tak akan kulupakan</div>
+    </div>
+
+    <div class="photo">
+      <img src="images/together.jpg"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="placeholder" style="display:none"><span>📷</span>Foto kenangan 6</div>
+      <div class="caption">Semoga ini selamanya...</div>
+    </div>
+
+  </div>
+  <p style="margin-top:25px;font-size:13px">Ayo buat kenangan yang indah bersama. ♡</p>
+</div>
+</section>
+
+<!-- LETTER -->
+<section id="letter">
+<div class="container center">
+  <div class="small pink">Dari Hati inimah..</div>
+  <h2>Ada Surat <i>Buat Ayang</i> 💌</h2>
+  <div class="letter" style="text-align:left">
+    <p>Hai Sayangkuu,</p>
+    <div id="typedLetter"></div>
+    <button class="outline" onclick="showLetter()" id="letterBtn" style="margin-top:10px">Baca semua koran ini sayang 💌</button>
+  </div>
+</div>
+</section>
+
+<!-- TIMELINE -->
+<section id="timeline" style="background:#edf2f4">
+<div class="container center">
+  <div class="small pink">Perjalanan Kita</div>
+  <h2>Our <i>Story</i> 🌷</h2>
+  <p>Kalau perjalanan kita dijadiin buku, ini beberapa halaman yang paling ingin aku simpan.</p>
+
+  <div class="timeline" style="text-align:left">
+    <div class="event">
+      <h3>🌸 Hari pertama kali kita bertemu</h3>
+      <p>Hari pertama kali kita bertemu sayang, di LPK. Kamu orangnya ceria banget bisa ngasih energi positif ke orang orang di sekeliling kamu, beruntungnya aku bisa jadi bagian dari kehidupan kamu.</p>
+    </div>
+    <div class="event">
+      <h3>💕 Awal kita</h3>
+      <p>Ketika semuanya mulai terasa berbeda. Aku kira kamu hanya bercanda, ternyata sekarang kamu menjadi orang yang selalu aku tunggu kabarnya.</p>
+    </div>
+    <div class="event">
+      <h3>✨ Petualangan kita</h3>
+      <p>Semua tawa, cerita, obrolan random, momen sederhana, dan hal-hal kecil yang ternyata menjadi kenangan besar. Aku ingin selalu merasakan kebahagiaan ini bersamamu selamanya.</p>
+    </div>
+    <div class="event">
+      <h3>🎂 Hari ini, kamu menginjak 26 tahun</h3>
+      <p>Hari ini aku ingin merayakan kamu sayang. Bukan hanya karena kamu bertambah usia, tetapi karena kamu sudah menjadi dirimu, terima kasih sudah bertahan sejauh ini. Aku ingin memastikan kamu selalu bahagia selamanya, jika tidak bisa maka aku akan buatkan kebahagiaan itu.</p>
+    </div>
+    <div class="event">
+      <h3>🌙 Masa depan kita</h3>
+      <p>Masih jauh perjalanan kita sayang, masih banyak yang harus kita usahakan bersama sampai di titik kita ga bisa dipisahkan nanti. Semoga masih banyak hari bahagia yang bisa kita rayakan.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- MINI GAME -->
+<section id="game">
+<div class="container center">
+  <div class="small pink">Sebuah game untukmu yang suka main game</div>
+  <h2>Coba Pencet <i>My Kokoro!</i> 💗</h2>
+  <p>Klik love love yang muncul sebanyak mungkin dalam 15 detik!</p>
+  <div id="score">Score: 0</div>
+  <button class="primary" id="startGame" onclick="startGame()">Mulai Sayanggg 🎮</button>
+  <div id="gameArea"></div>
+  <p id="gameMessage" style="margin-top:20px"></p>
+</div>
+</section>
+
+<!-- WISH JAR -->
+<section id="wishes" style="background:#edf2f4">
+<div class="container center">
+  <div class="small pink">Kaleng penuh cintaaa</div>
+  <h2>Disini Ada <i>Kaleng Doa</i> 🫙</h2>
+  <p>Tekan botol ini untuk membuka satu doa kecil dari aku untuk ayang.</p>
+  <div class="jar" onclick="openWish()">🫙</div>
+  <div id="wish" class="wish"></div>
+  <button class="outline" onclick="openWish()">Buka lagi buka lagiiii ✨</button>
+</div>
+</section>
+
+<!-- FINAL -->
+<section id="final">
+<div class="container center">
+  <div class="small pink">Satu hal lagi...</div>
+  <h2>Selamat Ulang Tahun ke 26,<br><i>My Favorite Person.</i></h2>
+  <p style="max-width:600px;margin:20px auto">
+    Semoga di usia 26 tahun ini ayang semakin bahagia,
+    semakin kuat, proses ke Jepangnya lancar, sehat selalu,
+    dan selalu dikelilingi orang-orang baik yang sayang sama ayang.
+  </p>
+  <p style="max-width:600px;margin:20px auto">
+    Terima kasih sudah kuat ya sayang.
+    Terima kasih sudah menjadi kamu, bangga banget sama ayang.
+    Dan terima kasih sudah mau menjadi bagian penting dalam hidupku sayang.
+  </p>
+  <h1 style="font-size:60px;margin:25px">I LOVE YOU ♡</h1>
+  <p>With all my love, always. 🌷</p>
+  <button class="primary" onclick="celebrate()" style="margin-top:25px">Surprise terakhir nihhh 🎉</button>
+  <p id="finalMessage" style="margin-top:25px;font-size:20px"></p>
+</div>
+</section>
+
+<footer>
+  Dibuat dengan cinta untuk orang yang paling aku suka ♡ · 8 Desember 2026 By Neko Chan
+</footer>
+</div>
+
+<audio id="birthdaySong" preload="metadata">
+  <source src="music/lagu.mp3" type="audio/mpeg">
+</audio>
+<button id="musicBtn" class="musicButton" type="button" onclick="toggleMusic()" aria-label="Putar lagu" title="Putar lagu">
+  <span class="musicButtonIcon" aria-hidden="true">
+    <svg viewBox="0 0 24 24"><path d="M19 3v12.2a3.8 3.8 0 1 1-2-3.35V7.2l-7 1.6v9.4a3.8 3.8 0 1 1-2-3.35V7.2L19 5.1V3z"/></svg>
+  </span>
+</button>
+<div id="toast"></div>
+
+<script>
+// ==========================
+// OPENING
+// ==========================
+function openGift(){
+  document.getElementById('opening').style.display='none';
+  document.getElementById('main').style.display='block';
+  confettiBurst();
+  document.getElementById('main').scrollIntoView();
+}
+
+// ==========================
+// COUNTDOWN
+// ==========================
+function countdown(){
+  const target=new Date('2026-12-08T00:00:00+07:00').getTime();
+  const now=Date.now();
+  const d=target-now;
+
+  if(d<=0){
+    document.getElementById('days').textContent='00';
+    document.getElementById('hours').textContent='00';
+    document.getElementById('minutes').textContent='00';
+    document.getElementById('seconds').textContent='00';
+    return;
+  }
+
+  document.getElementById('days').textContent=Math.floor(d/86400000);
+  document.getElementById('hours').textContent=Math.floor(d%86400000/3600000);
+  document.getElementById('minutes').textContent=Math.floor(d%3600000/60000);
+  document.getElementById('seconds').textContent=Math.floor(d%60000/1000);
+}
+countdown();
+setInterval(countdown,1000);
+
+// ==========================
+// LETTER
+// ==========================
+const letterText=`
+Barakallah Fii Umrik Cintakuu Dimyati Ardiansyah S ! ♡
+
+Sayang, sukoshi hanashiteimasu. Selamat ulang tahun yaa, udah 26 tahun sekarang ayang yee seumuran sekarang. Banyak banget hal yang udah ayang lewatin selama ini, aku ga tau berapa banyak luka yang udah ayang alami selama ini, banyak kecewa, banyak rasa sedih yang mungkin ayang sembunyiin sendiri. 
+Yang aku liat dan yang aku tau ayang manusia yang selalu senyum, ceria, positif vibes dan sembunyiin semua rasa sakit ayang biar gada yang tau. Sayang, buat aku kamu orang yang berharga banget, kamu udah jadi penolong buat banyak orang, ntah temen temen ayang, orang tua, dan yang paling banyak dibantu ayang itu aku.
+Aku mau bilang banyak terima kasih sama ayang, terima kasih udah jadi orang yang baik, terima kasih udah jadi orang yang selalu bikin aku senyum, bahagiain aku. Aku harap kedepannya ayang selalu bahagia, aku bakalan berusaha buat bahagiain ayang juga. Terima kasih sudah menjadikan aku perempuan beruntung yang punya pacar kek ayang ini.
+Aku gatau mau bilang apa lagi, aku cuma mau bilang aku sayang banget sama ayang, jangan pernah nyerah ya sayang, aku selalu ada buat ayang. Aku mau jadi orang pertama yang ngasih selamat pas ayang berhasil, aku juga  mau jadi orang pertama yang meluk ayang pas ayang lagi sedih.
+
+Semoga sehat selalu ya ganteng.
+Semoga lebih baik dari tahun tahun sebelumnya.
+Aku harap ayang selalu menjadi diri sendiri yang kuat.
+Aku harap ayang selalu merasa dicintai dan dihargai.
+
+Sekali lagi, Selamat Ulang Tahun Sayangku!
+I love you, more and more sayang. ♡
+
+With love, dari perempuan yang cerewet ini.
+`;
+
+let letterShown=false;
+function showLetter(){
+  if(letterShown)return;
+  letterShown=true;
+  document.getElementById('letterBtn').style.display='none';
+  const el=document.getElementById('typedLetter');
+  const words=letterText.trim().split('');
+  let i=0;
+  function type(){
+    if(i<words.length){
+      el.innerHTML+=words[i]==='\n'?'<br>':words[i];
+      i++;
+      setTimeout(type,13);
+    }
+  }
+  type();
+}
+
+// ==========================
+// WISH JAR
+// ==========================
+const wishes=[
+  "Semoga semua hal baik yang ayang doakan diam-diam segera datang buat ayang. ✨",
+  "Semoga ayang selalu sehat, panjang umur, dan bahagia selamanya.",
+  "Semoga rezekinya lancar terus, mengalir dari hal yang tak terduga.",
+  "Semoga ayang selalu punya keberanian untuk mengejar semua mimpi mimpi ayang.",
+  "Semoga setiap lelahmu digantikan dengan sesuatu yang indah.",
+  "Semoga ayang selalu dikelilingi orang-orang yang tulus.",
+  "Semoga ayang tidak pernah merasa sendirian dalam menghadapi dunia.",
+  "Semoga hatimu selalu punya ruang untuk bahagia.",
+  "Semoga ke Jepangnya lancar, dapet tasan baik, tempat kerja baik, lingkungan, gaji, dan rekan kerja yang baik juga.",
+  "Semoga kita bisa bareng bareng terus sebagai pasangan bahagia selamanyaa.",
+  "Semoga ayang selalu menjadi seseorang yang ayang banggakan.",
+  "Semoga tahun ke-26 ini menjadi salah satu tahun terbaik di hidup ayang. ♡"
+];
+let wishIndex=0;
+function openWish(){
+  const w=document.getElementById('wish');
+  w.style.display='block';
+  w.innerHTML=wishes[wishIndex%wishes.length];
+  wishIndex++;
+}
+
+// ==========================
+// MINI GAME
+// ==========================
+let score=0,playing=false,gameTimer;
+function startGame(){
+  if(playing)return;
+  playing=true;score=0;
+  document.getElementById('score').textContent='Score: 0';
+  document.getElementById('gameMessage').textContent='';
+  document.getElementById('startGame').textContent='Playing...';
+  const area=document.getElementById('gameArea');
+  area.innerHTML='';
+  let duration=15;
+
+  const interval=setInterval(()=>{
+    const heart=document.createElement('button');
+    heart.className='gameHeart';
+    heart.textContent=['💗','💕','❤️','💖'][Math.floor(Math.random()*4)];
+    heart.style.left=Math.random()*(area.clientWidth-50)+'px';
+    heart.style.top=Math.random()*(area.clientHeight-50)+'px';
+    heart.onclick=()=>{
+      if(!playing)return;
+      score++;
+      document.getElementById('score').textContent='Score: '+score;
+      heart.remove();
+    };
+    area.appendChild(heart);
+    setTimeout(()=>heart.remove(),1300);
+  },400);
+
+  gameTimer=setInterval(()=>{
+    duration--;
+    if(duration<=0){
+      clearInterval(interval);
+      clearInterval(gameTimer);
+      playing=false;
+      area.innerHTML='';
+      document.getElementById('startGame').textContent='Play Again 🎮';
+      document.getElementById('gameMessage').innerHTML=
+      `You collected ${score} hearts! 💗<br>
+      ${score>=20?'Wow! You collected so much love!':score>=10?'Not bad, love collector!':'All these hearts are yours anyway!'}<br>
+      <span class="pink">And you deserve every single one of them.</span>`;
+    }
+  },1000);
+}
+
+// ==========================
+// CONFETTI
+// ==========================
+const canvas=document.getElementById('confetti');
+const ctx=canvas.getContext('2d');
+let particles=[];
+function resize(){
+  canvas.width=window.innerWidth;
+  canvas.height=window.innerHeight;
+}
+resize();
+window.addEventListener('resize',resize);
+
+function confettiBurst(){
+  for(let i=0;i<180;i++){
+    particles.push({
+      x:Math.random()*canvas.width,
+      y:-Math.random()*canvas.height*.5,
+      vx:(Math.random()-.5)*6,
+      vy:Math.random()*5+2,
+      size:Math.random()*7+3,
+      color:['#6f9bb5','#3f718f','#d0b46b','#ffffff','#9fb5c2'][Math.floor(Math.random()*5)],
+      rotation:Math.random()*6,
+      life:160
+    });
+  }
+}
+function celebrate(){
+  confettiBurst();
+  document.getElementById('finalMessage').innerHTML=
+  '🎉 Happy Birthday! 🎉<br>Sending you a million kisses and hugs! 💋';
+  for(let i=0;i<10;i++)createFloatingHeart();
+}
+function createFloatingHeart(){
+  const h=document.createElement('div');
+  h.textContent=['💗','💖','💕','❤️','🌷'][Math.floor(Math.random()*5)];
+  h.style.cssText=`position:fixed;bottom:-40px;left:${Math.random()*100}vw;font-size:${20+Math.random()*30}px;z-index:99;pointer-events:none;`;
+  document.body.appendChild(h);
+  h.animate([
+    {transform:'translateY(0)',opacity:1},
+    {transform:`translateY(-${window.innerHeight+100}px)`,opacity:0}
+  ],{duration:3000+Math.random()*2000});
+  setTimeout(()=>h.remove(),5000);
+}
+function animateConfetti(){
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+  particles.forEach((p,i)=>{
+    p.x+=p.vx;p.y+=p.vy;p.rotation+=.05;p.life--;
+    ctx.save();
+    ctx.translate(p.x,p.y);ctx.rotate(p.rotation);
+    ctx.fillStyle=p.color;
+    ctx.fillRect(-p.size/2,-p.size/2,p.size,p.size*.7);
+    ctx.restore();
+  });
+  particles=particles.filter(p=>p.life>0&&p.y<canvas.height+20);
+  requestAnimationFrame(animateConfetti);
+}
+animateConfetti();
+
+async function toggleMusic(){
+  const audio=document.getElementById('birthdaySong');
+  const button=document.getElementById('musicBtn');
+
+  if(audio.paused){
+    try{
+      await audio.play();
+      button.classList.add('is-playing');
+      button.setAttribute('aria-label','Jeda lagu');
+      button.title='Jeda lagu';
+    }catch(error){
+      toast('Lagu tidak dapat diputar. Periksa file music/lagu.mp3.');
+    }
+  }else{
+    audio.pause();
+    button.classList.remove('is-playing');
+    button.setAttribute('aria-label','Putar lagu');
+    button.title='Putar lagu';
+  }
+}
+
+function toast(text){
+  const t=document.getElementById('toast');
+  t.textContent=text;t.style.display='block';
+  setTimeout(()=>t.style.display='none',2200);
+}
+
+// Random ambient hearts
+setInterval(()=>{
+  if(document.getElementById('main').style.display==='none')return;
+  if(Math.random()>.5)createFloatingHeart();
+},4000);
+</script>
+</body>
+</html>

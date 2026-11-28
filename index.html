@@ -289,42 +289,42 @@ footer{padding:35px;text-align:center;font-size:12px}
 
     <!-- GANTI URL FOTO DI BAGIAN SRC -->
     <div class="photo">
-      <img src="images/pav.jpg"
+      <img src="pav.jpg"
            onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
       <div class="placeholder" style="display:none"><span>📷</span>Foto kenangan 1</div>
       <div class="caption">Momen Favorit ♡</div>
     </div>
 
     <div class="photo">
-      <img src="images/ursmile.jpg"
+      <img src="ursmile.jpg"
            onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
       <div class="placeholder" style="display:none"><span>📷</span>Foto kenangan 2</div>
       <div class="caption">Senyumanmu yang manis</div>
     </div>
 
     <div class="photo">
-      <img src="images/never%20forget.jpg"
+      <img src="never%20forget.jpg"
            onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
       <div class="placeholder" style="display:none"><span>📷</span>Foto kenangan 3</div>
       <div class="caption">Hari yang tidak akan kulupakan</div>
     </div>
 
     <div class="photo">
-      <img src="images/pav%20personn.jpg"
+      <img src="pav%20personn.jpg"
            onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
       <div class="placeholder" style="display:none"><span>📷</span>Foto kenangan 4</div>
       <div class="caption">Orang Favoritku</div>
     </div>
 
     <div class="photo">
-      <img src="images/forever.jpg"
+      <img src="forever.jpg"
            onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
       <div class="placeholder" style="display:none"><span>📷</span>Foto kenangan 5</div>
       <div class="caption">Momen yang tak akan kulupakan</div>
     </div>
 
     <div class="photo">
-      <img src="images/together.jpg"
+      <img src="together.jpg"
            onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
       <div class="placeholder" style="display:none"><span>📷</span>Foto kenangan 6</div>
       <div class="caption">Semoga ini selamanya...</div>
@@ -433,7 +433,7 @@ footer{padding:35px;text-align:center;font-size:12px}
 </div>
 
 <audio id="birthdaySong" preload="metadata">
-  <source src="music/lagu.mp3" type="audio/mpeg">
+  <source src="lagu.mp3" type="audio/mpeg">
 </audio>
 <button id="musicBtn" class="musicButton" type="button" onclick="toggleMusic()" aria-label="Putar lagu" title="Putar lagu">
   <span class="musicButtonIcon" aria-hidden="true">
@@ -658,7 +658,7 @@ async function toggleMusic(){
       button.setAttribute('aria-label','Jeda lagu');
       button.title='Jeda lagu';
     }catch(error){
-      toast('Lagu tidak dapat diputar. Periksa file music/lagu.mp3.');
+      toast('Lagu tidak dapat diputar. Periksa file lagu.mp3.');
     }
   }else{
     audio.pause();
